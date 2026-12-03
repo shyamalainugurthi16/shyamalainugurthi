@@ -1,5 +1,5 @@
 
-# Hi, I'm Ganigera Vishwanath 👋
+# Hi, I'm Shyamala 👋
 
 🎓 Final-Year Biomedical Engineering Student
 
@@ -15,6 +15,7 @@ Bharath Institute of Science and Technology
 Narayana Health, Bangalore
 
 ## Academic Projects
+
 1. Patient Continuous Monitoring and Treatment
    for Chronic Heart Disease
 
@@ -29,7 +30,14 @@ Narayana Health, Bangalore
 - Basic Electronics
 
 ## Languages
-English | Kannada | Telugu | Tamil | Hindi
+- English
+- Telugu
+
+## Career Interests
+- Biomedical Service Engineer
+- Medical Device Engineer
+- Application Specialist
+- Technical Support Engineer
 
 ## Connect With Me
 LinkedIn: Add your LinkedIn URL
