@@ -18,10 +18,6 @@ Narayana Health, Bangalore
 
 1. Patient Continuous Monitoring and Treatment
    for Chronic Heart Disease
-
-2. Laser Doppler Blood Perfusion Monitor
-   for Microvascular Health Screening
-
 ## Technical Interests
 - Biomedical Instrumentation
 - Medical Equipment
